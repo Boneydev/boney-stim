@@ -1,0 +1,11 @@
+add the image to ox inventory web images 
+add the item below to ox inventory data items.lua 
+
+
+['boney_stim'] = {
+    label = 'Boney Stim',
+    weight = 150,
+    stack = true,
+    close = true,
+    description = 'Prototype stimulant developed by Boney Systems.'
+},
